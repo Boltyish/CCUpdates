@@ -7,12 +7,12 @@ author: Clark County SMP
 softdepend: [ZNPCsPlus, CCCrates, CCRewards, CCBridge]
 commands:
   updates:
-    description: Read the server updates book (staff subcommands: reload, admin, setup)
-    usage: /<command> [reload|admin|setup|list|help]
+    description: "Read the server updates book (staff subcommands: reload, admin, setup)"
+    usage: "/<command> [reload|admin|setup|list|help]"
     aliases: [ccupdates]
   changelog:
     description: Read the server updates book
-    usage: /<command>
+    usage: "/<command>"
 permissions:
   ccupdates.use:
     description: Read the updates book
@@ -21,7 +21,7 @@ permissions:
     description: Reload CCUpdates text and config without a restart
     default: op
   ccupdates.owner:
-    description: Admin GUI, NPC setup, verify/publish/hide/remove
+    description: "Admin GUI, NPC setup, verify/publish/hide/remove"
     default: op
     children:
       ccupdates.use: true
