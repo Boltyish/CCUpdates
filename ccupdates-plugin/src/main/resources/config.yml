@@ -1,0 +1,70 @@
+# CCUpdates config. Edit freely (CCBridge friendly) and run /updates reload - no restart needed.
+# Update TEXT lives in updates.yml, not here.
+config-version: 1
+
+auto-reload:
+  enabled: true          # re-read updates.yml / config.yml when the file changes on disk
+  interval-seconds: 5
+
+owner:
+  # Optional hard lock: if non-empty, ONLY these player UUIDs may use owner commands/GUI,
+  # even if someone else is given ccupdates.owner. Leave empty to rely on the permission alone.
+  uuids: []
+
+book:
+  title: "Clark County Updates"   # shown on the book item, max 32 chars
+  author: "Clark County SMP"
+  heading: "&6&lClark County SMP"
+  subheading: "&5&lNew Horizons"
+  body-color: "&8"
+  show-in-development: true
+  show-coming-soon: true
+  max-pages: 100                  # Minecraft limit; oldest entries drop out of the BOOK (not the file) if exceeded
+
+npc:
+  provider: auto                  # auto = ZNPCsPlus when it works, else a native villager | znpcsplus | native
+  id: ccupdates
+  display-name: "&5&lServer &6&lUpdates"
+  # Commands run AS THE OWNER by '/updates setup' (ZNPCsPlus places the NPC at the sender's location).
+  # {id} = npc.id. Defaults follow the ZNPCsPlus 2.x command layout; they are checked at runtime and
+  # CCUpdates falls back to a native villager if ZNPCsPlus did not create the NPC.
+  znpcsplus:
+    create: "npc create {id} villager"
+    configure:
+      - "npc action add {id} PLAYER_COMMAND RIGHT_CLICK 0 updates"
+    delete: "npc delete {id}"
+    verify-delay-ticks: 40
+
+hologram:
+  enabled: true
+  new-update-hours: 48            # show the NEW UPDATE hologram for this long after a release
+  new-lines:
+    - "&6&lNEW UPDATE"
+    - "&5{title}"
+    - "&7Right-click to read"
+  idle-lines:
+    - "&5&lServer Updates"
+    - "&7Right-click to read"
+
+announcement:
+  enabled: true
+  lines:
+    - "&8&m                              "
+    - "&6&lNEW UPDATE &8» &5{title} &7{version}"
+    - "&7{summary}"
+  button: "&6&l[CLICK TO READ]"
+  sound: ENTITY_PLAYER_LEVELUP    # blank = silent
+  sound-volume: 0.7
+
+join-notification:
+  enabled: true
+  delay-ticks: 80
+  message: "&6&lUpdates &8» &7{count} new update(s) since you last read! "
+  button: "&5&l[READ NOW]"
+
+messages:
+  prefix: "&8[&6Updates&8] &7"
+  no-permission: "&cYou do not have permission."
+  players-only: "&cOnly players can do that."
+  reloaded: "&aReloaded: {result}"
+  empty: "&7No updates have been published yet."

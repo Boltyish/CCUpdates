@@ -1,0 +1,220 @@
+# CCUpdates - central changelog. Safe to edit while the server runs, then use /updates reload
+# (or wait for auto-reload). Each key under 'updates:' is a stable, unique update id.
+# status: RELEASED | IN_DEVELOPMENT | COMING_SOON. RELEASED is only kept when 'verified: true'
+# (verified live deployment); otherwise the entry is shown as IN_DEVELOPMENT.
+# published-at: 0 = historical entry (never announced); omit it to announce a new release.
+# 'removed' lists ids the owner deleted; plugins cannot re-register them.
+schema: 1
+updates:
+  new-horizons-begins:
+    title: New Horizons Begins
+    date: '2026-10-14'
+    status: RELEASED
+    verified: true
+    verified-by: owner-baseline
+    owner-edited: true
+    published-at: 0
+    description:
+      - Clark County SMP | New Horizons launches.
+      - Java and browser connectivity, new domain and icon, browser skin compatibility and the server list.
+  security-patch-oct-16:
+    title: Security Patch
+    date: '2026-10-16'
+    status: RELEASED
+    verified: true
+    verified-by: owner-baseline
+    owner-edited: true
+    published-at: 0
+    description:
+      - The reported Netherite dupe is fixed.
+      - Security, client and world management improvements.
+  early-access:
+    title: Early Access
+    date: '2026-10-20'
+    status: RELEASED
+    verified: true
+    verified-by: owner-baseline
+    owner-edited: true
+    published-at: 0
+    description:
+      - New lobby and a Survival NPC/world.
+      - StrengthSMP and the foundation for future content.
+  browser-client-update:
+    title: Browser Client Update
+    date: '2026-10-22'
+    version: 1.16.5 u3
+    status: RELEASED
+    verified: true
+    verified-by: owner-baseline
+    owner-edited: true
+    published-at: 0
+    description:
+      - Browser client 1.16.5 u3 with a preconfigured connection.
+      - Branding, loading and multiplayer connectivity improvements.
+  county-halloween:
+    title: County Halloween
+    date: '2026-10-27'
+    end-date: '2026-11-01'
+    status: RELEASED
+    verified: true
+    verified-by: owner-baseline
+    owner-edited: true
+    published-at: 0
+    description:
+      - Halloween branding, TAB and decorations, the CountyHalloween custom plugin, lobby and Backrooms.
+      - Planned pumpkin mobs and special diamond / rare netherite scrap drops. Exact event drop deployment is unverified.
+      - Core Survival stayed open. The event concluded Nov 1.
+  survival-baseline:
+    title: Survival Baseline
+    date: '2026-11-02'
+    status: RELEASED
+    verified: true
+    verified-by: owner-baseline
+    owner-edited: true
+    published-at: 0
+    description:
+      - Survival, StrengthSMP, lobby, world management and maintenance baseline.
+      - Exact v1.0.0 version not verified.
+  the-wilds:
+    title: The Wilds
+    date: '2026-11-05'
+    end-date: '2026-11-06'
+    status: RELEASED
+    verified: true
+    verified-by: owner-baseline
+    owner-edited: true
+    published-at: 0
+    description:
+      - Survival expansion with purple TAB and Halloween removal.
+      - Vein mining, tree felling, graves and custom enchants.
+  technical-improvements:
+    title: Technical Improvements
+    date: '2026-11-12'
+    end-date: '2026-11-16'
+    status: RELEASED
+    verified: true
+    verified-by: owner-baseline
+    owner-edited: true
+    published-at: 0
+    plugin: CCSMPControl
+    description:
+      - CCSMPControl, staff permissions and browser configuration.
+      - Audit, compatibility, loading, security and reliability work.
+  hearts-arise-preview:
+    title: Hearts Arise Preview
+    date: '2026-11-19'
+    status: RELEASED
+    verified: true
+    verified-by: owner-baseline
+    owner-edited: true
+    published-at: 0
+    description:
+      - Optional Lifesteal with heart progression and staff management.
+      - Traditional Survival is preserved, with a transition away from Strength.
+  hearts-arise:
+    title: Hearts Arise
+    date: '2026-11-30'
+    end-date: '2026-12-02'
+    version: 1.0.0
+    status: RELEASED
+    verified: true
+    verified-by: owner-baseline
+    owner-edited: true
+    published-at: 0
+    plugin: CCLifesteal
+    description:
+      - Strength is retired. CCLifesteal launches; you start with 10 hearts (5 to 20).
+      - Participating PvP, staff controls and traditional survival.
+      - Custom health enchants and protections.
+  lobby-and-infrastructure:
+    title: Lobby & Infrastructure
+    date: '2026-12-02'
+    status: RELEASED
+    verified: true
+    verified-by: owner-baseline
+    owner-edited: true
+    published-at: 0
+    description:
+      - CCLobbyGuard blocks prohibited lobby interactions, with a separate Survival inventory.
+      - PvP retired, Backrooms access added.
+      - CCBridge remote management, which will help the server be developed about 5x faster.
+      - Install, maintenance, file-level backup rollback and a dev workflow.
+  lobbyguard-1-1-0:
+    title: LobbyGuard v1.1.0
+    date: '2026-12-02'
+    version: 1.1.0
+    status: RELEASED
+    verified: true
+    verified-by: owner-baseline
+    owner-edited: true
+    published-at: 0
+    plugin: CCLobbyGuard
+    description:
+      - Deployed with owner pin/auth integration and inventory isolation.
+      - Normal online test movement, restart and PREVENT checks passed.
+      - The actual void bug still needs an in-game test.
+  cccrates-1-0-0:
+    title: CCCrates v1.0.0
+    date: '2026-12-03'
+    version: 1.0.0
+    status: IN_DEVELOPMENT
+    verified: false
+    owner-edited: true
+    published-at: -1
+    plugin: CCCrates
+    description:
+      - 43 crates and 344 outcomes, challenges and isolated keys, with future integrations.
+      - Built, but live deployment is not yet verified. Released only after verification.
+  double-enderchest-repair:
+    title: Double EnderChest Repair
+    status: IN_DEVELOPMENT
+    verified: false
+    owner-edited: true
+    published-at: -1
+    description:
+      - 54-slot Double EnderChest repair. Status needs confirmation.
+  ccrewards:
+    title: CCRewards
+    status: IN_DEVELOPMENT
+    verified: false
+    owner-edited: true
+    published-at: -1
+    plugin: CCRewards
+    description:
+      - Rewards system, in development.
+  ccupdates-1-0-0:
+    title: CCUpdates v1.0.0
+    version: 1.0.0
+    status: IN_DEVELOPMENT
+    verified: false
+    owner-edited: true
+    published-at: -1
+    plugin: CCUpdates
+    description:
+      - This in-game updates book, NPC and API. Released after live verification.
+  oneblock:
+    title: OneBlock
+    status: COMING_SOON
+    verified: false
+    owner-edited: true
+    published-at: -1
+    description:
+      - OneBlock is coming soon.
+  frostfall:
+    title: Frostfall
+    status: COMING_SOON
+    verified: false
+    owner-edited: true
+    published-at: -1
+    description:
+      - Frostfall is coming soon.
+  duels:
+    title: Duels
+    status: COMING_SOON
+    verified: false
+    owner-edited: true
+    published-at: -1
+    description:
+      - Duels are coming soon.
+removed:
+  - building-schematics-nov-09
