@@ -7,6 +7,9 @@
   Current SHA-256 (plugin): `f93e6a14ce4e6e7b33ac208c067b8f636400a1ee73bb74808661a5ac67826d6d`.
 - 35 focused tests: pagination, permissions, persistence, duplicates, reload, NPC provider policy, API registration/idempotency, shipped plugin.yml/config/seed parsing.
 
+## Live status
+Deployed 16:15 UTC 2026-12-03 after an announced restart: `CCUpdates 1.0.0 enabled: 19 entries, API v1`, no updates.yml warnings. Entry `ccupdates-1-0-0` was verified (plugin enabled live; book/NPC not yet tested in-game) and published, which announced it to online players.
+
 ## What is verified vs not
 - Verified by tests/build: store, idempotent API, release rules, pagination, access policy, resource parsing, Java 17 bytecode.
 - NOT verifiable offline (needs the live server): book rendering/click pages, admin GUI, villager NPC, hologram, join notice.
